@@ -1,0 +1,16 @@
+{
+    "name": "custom/primary_tab_style",
+    "description": "Restyles the primary tabs to have a fixed position at the bottom of the window and centered.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "minimum-stability": "dev",
+    "require": {
+        "drupal/core": "^11"
+    },
+    "extra": {
+        "drupal": {
+            "version": "1.7",
+            "project": "primary_tab_style"
+        }
+    }
+}

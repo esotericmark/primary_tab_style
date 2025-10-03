@@ -1,0 +1,386 @@
+/**
+ * Primary Tab Style module styling.
+ *
+ * Positions primary tabs at the bottom of the window and centers them.
+ * Updated to work with Barrio theme (Bootstrap-based), Olivaro theme, and other popular Drupal themes.
+ */
+
+/* Target the primary tabs navigation - comprehensive selectors for Barrio, Olivaro and other themes */
+#content .tabs.primary,
+.tabs.primary,
+.region-content .tabs.primary,
+.page-content .tabs.primary,
+.main-content .tabs.primary,
+.content .tabs.primary,
+#main .tabs.primary,
+#page .tabs.primary,
+.nav-tabs.primary,
+ul.primary,
+.primary-tabs,
+#content ul.primary,
+.region-content ul.primary,
+.page-content ul.primary,
+.main-content ul.primary,
+.content ul.primary,
+#main ul.primary,
+#page ul.primary,
+/* Additional selectors for Olivaro theme */
+#block-primary-tabs,
+.block-primary-tabs,
+.block-local-tasks-block,
+#block-local-tasks,
+.local-tasks,
+.local-tasks-block,
+.navigation .tabs,
+.navigation .primary,
+.navigation-tabs,
+.tabs-wrapper,
+.primary-tabs-wrapper,
+.local-tasks-wrapper,
+.block-local-tasks-block ul,
+.block-local-tasks-block .tabs.primary {
+  position: fixed !important;
+  bottom: 1rem !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  text-align: center !important;
+  z-index: 9999 !important;
+  padding: 10px 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  list-style: none !important;
+  border-bottom: none !important;
+}
+
+/* Center the tabs within the navigation - preserve table display for specific elements */
+#content .tabs.primary,
+.tabs.primary,
+.region-content .tabs.primary,
+.page-content .tabs.primary,
+.main-content .tabs.primary,
+.content .tabs.primary,
+#main .tabs.primary,
+#page .tabs.primary,
+.nav-tabs.primary,
+ul.primary,
+.primary-tabs,
+#content ul.primary,
+.region-content ul.primary,
+.page-content ul.primary,
+.main-content ul.primary,
+.content ul.primary,
+#main ul.primary,
+#page ul.primary {
+  display: block !important;
+  text-align: center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+/* Special handling for Olivaro theme elements that need to maintain table display */
+#block-primary-tabs,
+.block-primary-tabs,
+.block-local-tasks-block,
+#block-local-tasks,
+.local-tasks,
+.local-tasks-block,
+.navigation .tabs,
+.navigation .primary,
+.navigation-tabs,
+.tabs-wrapper,
+.primary-tabs-wrapper,
+.local-tasks-wrapper,
+.block-local-tasks-block ul,
+.block-local-tasks-block .tabs.primary,
+#block-olivero-primary-local-tasks {
+  display: table !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+/* Center table-display elements */
+#block-primary-tabs,
+.block-primary-tabs,
+.block-local-tasks-block,
+#block-local-tasks,
+.local-tasks,
+.local-tasks-block,
+.navigation .tabs,
+.navigation .primary,
+.navigation-tabs,
+.tabs-wrapper,
+.primary-tabs-wrapper,
+.local-tasks-wrapper,
+.block-local-tasks-block ul,
+.block-local-tasks-block .tabs.primary,
+#block-olivero-primary-local-tasks {
+  text-align: center !important;
+}
+
+/* Style individual tab items */
+#content .tabs.primary li,
+.tabs.primary li,
+.region-content .tabs.primary li,
+.page-content .tabs.primary li,
+.main-content .tabs.primary li,
+.content .tabs.primary li,
+#main .tabs.primary li,
+#page .tabs.primary li,
+.nav-tabs.primary li,
+ul.primary li,
+.primary-tabs li,
+#content ul.primary li,
+.region-content ul.primary li,
+.page-content ul.primary li,
+.main-content ul.primary li,
+.content ul.primary li,
+#main ul.primary li,
+#page ul.primary li,
+/* Additional selectors for Olivaro theme */
+#block-primary-tabs li,
+.block-primary-tabs li,
+.block-local-tasks-block li,
+#block-local-tasks li,
+.local-tasks li,
+.local-tasks-block li,
+.navigation .tabs li,
+.navigation .primary li,
+.navigation-tabs li,
+.tabs-wrapper li,
+.primary-tabs-wrapper li,
+.local-tasks-wrapper li,
+.block-local-tasks-block ul li,
+.block-local-tasks-block .tabs.primary li {
+  display: inline-block !important;
+  margin: 0 5px !important;
+  padding: 0 !important;
+}
+
+/* Style the tab links */
+#content .tabs.primary li a,
+.tabs.primary li a,
+.region-content .tabs.primary li a,
+.page-content .tabs.primary li a,
+.main-content .tabs.primary li a,
+.content .tabs.primary li a,
+#main .tabs.primary li a,
+#page .tabs.primary li a,
+.nav-tabs.primary li a,
+ul.primary li a,
+.primary-tabs li a,
+#content ul.primary li a,
+.region-content ul.primary li a,
+.page-content ul.primary li a,
+.main-content ul.primary li a,
+.content ul.primary li a,
+#main ul.primary li a,
+#page ul.primary li a,
+/* Additional selectors for Olivaro theme */
+#block-primary-tabs li a,
+.block-primary-tabs li a,
+.block-local-tasks-block li a,
+#block-local-tasks li a,
+.local-tasks li a,
+.local-tasks-block li a,
+.navigation .tabs li a,
+.navigation .primary li a,
+.navigation-tabs li a,
+.tabs-wrapper li a,
+.primary-tabs-wrapper li a,
+.local-tasks-wrapper li a,
+.block-local-tasks-block ul li a,
+.block-local-tasks-block .tabs.primary li a {
+  display: inline-block !important;
+  padding: 8px 15px !important;
+  background-color: ButtonFace !important;
+  border: 1px solid ButtonBorder !important;
+  border-radius: 4px !important;
+  text-decoration: none !important;
+  color: ButtonText !important;
+  transition: all 0.2s ease-in-out !important;
+  font-weight: normal !important;
+}
+
+/* Hover effect for tab links */
+#content .tabs.primary li a:hover,
+.tabs.primary li a:hover,
+.region-content .tabs.primary li a:hover,
+.page-content .tabs.primary li a:hover,
+.main-content .tabs.primary li a:hover,
+.content .tabs.primary li a:hover,
+#main .tabs.primary li a:hover,
+#page .tabs.primary li a:hover,
+.nav-tabs.primary li a:hover,
+ul.primary li a:hover,
+.primary-tabs li a:hover,
+#content ul.primary li a:hover,
+.region-content ul.primary li a:hover,
+.page-content ul.primary li a:hover,
+.main-content ul.primary li a:hover,
+.content ul.primary li a:hover,
+#main ul.primary li a:hover,
+#page ul.primary li a:hover,
+/* Additional selectors for Olivaro theme */
+#block-primary-tabs li a:hover,
+.block-primary-tabs li a:hover,
+.block-local-tasks-block li a:hover,
+#block-local-tasks li a:hover,
+.local-tasks li a:hover,
+.local-tasks-block li a:hover,
+.navigation .tabs li a:hover,
+.navigation .primary li a:hover,
+.navigation-tabs li a:hover,
+.tabs-wrapper li a:hover,
+.primary-tabs-wrapper li a:hover,
+.local-tasks-wrapper li a:hover,
+.block-local-tasks-block ul li a:hover,
+.block-local-tasks-block .tabs.primary li a:hover {
+  background-color: Highlight !important;
+  border-color: Highlight !important;
+  color: HighlightText !important;
+}
+
+/* Active tab styling */
+#content .tabs.primary li.is-active,
+.tabs.primary li.is-active,
+.region-content .tabs.primary li.is-active,
+.page-content .tabs.primary li.is-active,
+.main-content .tabs.primary li.is-active,
+.content .tabs.primary li.is-active,
+#main .tabs.primary li.is-active,
+#page .tabs.primary li.is-active,
+.nav-tabs.primary li.is-active,
+ul.primary li.is-active,
+.primary-tabs li.is-active,
+#content ul.primary li.is-active,
+.region-content ul.primary li.is-active,
+.page-content ul.primary li.is-active,
+.main-content ul.primary li.is-active,
+.content ul.primary li.is-active,
+#main ul.primary li.is-active,
+#page ul.primary li.is-active {
+  display: none !important;
+}
+
+/* Active tab styling for Olivaro theme - still hide but with different approach if needed */
+#block-primary-tabs li.is-active,
+.block-primary-tabs li.is-active,
+.block-local-tasks-block li.is-active,
+#block-local-tasks li.is-active,
+.local-tasks li.is-active,
+.local-tasks-block li.is-active,
+.navigation .tabs li.is-active,
+.navigation .primary li.is-active,
+.navigation-tabs li.is-active,
+.tabs-wrapper li.is-active,
+.primary-tabs-wrapper li.is-active,
+.local-tasks-wrapper li.is-active,
+.block-local-tasks-block ul li.is-active,
+.block-local-tasks-block .tabs.primary li.is-active {
+  display: none !important;
+}
+
+/* Specific styling for Bootstrap Barrio theme active tabs */
+li.active.nav-item {
+  visibility: hidden !important;
+}
+
+/* Ensure content doesn't overlap with fixed tabs */
+body {
+  padding-bottom: calc(60px + 1rem) !important;
+}
+
+/* Additional specificity for Barrio theme and Bootstrap-based themes */
+.nav-tabs.primary,
+ul.primary,
+.primary-tabs {
+  position: fixed !important;
+  bottom: 1rem !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  text-align: center !important;
+  z-index: 9999 !important;
+}
+
+/* Additional specificity for Olivaro theme */
+#block-primary-tabs,
+.block-primary-tabs,
+.block-local-tasks-block,
+.block-local-tasks-block .tabs.primary {
+  position: fixed !important;
+  bottom: 1rem !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  text-align: center !important;
+  z-index: 9999 !important;
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 768px) {
+  #content .tabs.primary,
+  .tabs.primary,
+  .region-content .tabs.primary,
+  .page-content .tabs.primary,
+  .main-content .tabs.primary,
+  .content .tabs.primary,
+  #main .tabs.primary,
+  #page .tabs.primary,
+  .nav-tabs.primary,
+  ul.primary,
+  .primary-tabs,
+  /* Additional selectors for Olivaro theme */
+  #block-primary-tabs,
+  .block-primary-tabs,
+  .block-local-tasks-block,
+  #block-local-tasks,
+  .local-tasks,
+  .local-tasks-block,
+  .navigation .tabs,
+  .navigation .primary,
+  .navigation-tabs,
+  .tabs-wrapper,
+  .primary-tabs-wrapper,
+  .local-tasks-wrapper,
+  .block-local-tasks-block ul,
+  .block-local-tasks-block .tabs.primary {
+    padding: 5px 0 !important;
+    font-size: 0.9em !important;
+  }
+  
+  #content .tabs.primary li a,
+  .tabs.primary li a,
+  .region-content .tabs.primary li a,
+  .page-content .tabs.primary li a,
+  .main-content .tabs.primary li a,
+  .content .tabs.primary li a,
+  #main .tabs.primary li a,
+  #page .tabs.primary li a,
+  .nav-tabs.primary li a,
+  ul.primary li a,
+  .primary-tabs li a,
+  /* Additional selectors for Olivaro theme */
+  #block-primary-tabs li a,
+  .block-primary-tabs li a,
+  .block-local-tasks-block li a,
+  #block-local-tasks li a,
+  .local-tasks li a,
+  .local-tasks-block li a,
+  .navigation .tabs li a,
+  .navigation .primary li a,
+  .navigation-tabs li a,
+  .tabs-wrapper li a,
+  .primary-tabs-wrapper li a,
+  .local-tasks-wrapper li a,
+  .block-local-tasks-block ul li a,
+  .block-local-tasks-block .tabs.primary li a {
+    padding: 6px 10px !important;
+    margin: 0 2px !important;
+  }
+  
+  body {
+    padding-bottom: calc(50px + 1rem) !important;
+  }
+}

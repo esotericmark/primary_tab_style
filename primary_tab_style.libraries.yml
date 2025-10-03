@@ -1,0 +1,4 @@
+primary-tab-style:
+  css:
+    theme:
+      css/primary-tab-style.css: { weight: 1000 }

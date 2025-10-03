@@ -1,0 +1,7 @@
+name: Primary Tab Style
+type: module
+description: Restyles the primary tabs to have a fixed position at the bottom of the window and centered.
+core_version_requirement: ^11
+package: Custom
+dependencies:
+  - drupal:system

@@ -1,0 +1,67 @@
+<?php
+
+/**
+ * @file
+ * Primary Tab Style module.
+ *
+ * Restyles the primary tabs to have a fixed position at the bottom of the window
+ * and centered.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_page_attachments().
+ *
+ * Attach our custom CSS library to non-admin pages only.
+ */
+function primary_tab_style_page_attachments(array &$attachments) {
+  // Check if we're on an admin page
+  $route_match = \Drupal::routeMatch();
+  $route = $route_match->getRouteObject();
+  
+  // Don't attach the library on admin pages
+  if ($route && strpos($route->getPath(), '/admin') === 0) {
+    return;
+  }
+  
+  // Also check for pages with admin theme
+  $theme_manager = \Drupal::service('theme.manager');
+  $active_theme = $theme_manager->getActiveTheme();
+  $admin_themes = \Drupal::config('system.theme')->get('admin');
+  
+  if ($active_theme->getName() == $admin_themes) {
+    return;
+  }
+  
+  // Add our library to non-admin pages with a higher weight to ensure it overrides theme styles.
+  $attachments['#attached']['library'][] = 'primary_tab_style/primary-tab-style';
+}
+
+/**
+ * Implements hook_page_attachments_alter().
+ *
+ * Ensure our styles are applied with high priority on non-admin pages.
+ */
+function primary_tab_style_page_attachments_alter(array &$attachments) {
+  // Check if we're on an admin page
+  $route_match = \Drupal::routeMatch();
+  $route = $route_match->getRouteObject();
+  
+  // Don't attach the library on admin pages
+  if ($route && strpos($route->getPath(), '/admin') === 0) {
+    return;
+  }
+  
+  // Also check for pages with admin theme
+  $theme_manager = \Drupal::service('theme.manager');
+  $active_theme = $theme_manager->getActiveTheme();
+  $admin_themes = \Drupal::config('system.theme')->get('admin');
+  
+  if ($active_theme->getName() == $admin_themes) {
+    return;
+  }
+  
+  // Make sure our library is attached with high priority
+  $attachments['#attached']['library'][] = 'primary_tab_style/primary-tab-style';
+}

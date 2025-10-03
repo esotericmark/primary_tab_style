@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primary Tab Style Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            padding-bottom: 100px; /* Space for fixed tabs */
+        }
+        
+        /* Simulate Barrio theme structure */
+        .barrio-demo {
+            background-color: #f0f0f0;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .barrio-demo .tabs.primary {
+            background-color: #e9ecef;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .barrio-demo .tabs.primary li {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        .barrio-demo .tabs.primary li a {
+            text-decoration: none;
+            padding: 8px 12px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        .barrio-demo .tabs.primary li a:hover {
+            background-color: #e9ecef;
+        }
+        
+        .barrio-demo .tabs.primary li.is-active a {
+            background-color: #007bff;
+            color: white;
+        }
+        
+        /* Simulate Olivaro theme structure */
+        .olivaro-demo {
+            background-color: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .olivaro-demo #block-primary-tabs {
+            background-color: #e9ecef;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .olivaro-demo #block-primary-tabs li {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        .olivaro-demo #block-primary-tabs li a {
+            text-decoration: none;
+            padding: 8px 12px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        .olivaro-demo #block-primary-tabs li a:hover {
+            background-color: #e9ecef;
+        }
+        
+        .olivaro-demo #block-primary-tabs li.is-active a {
+            background-color: #28a745;
+            color: white;
+        }
+        
+        /* Simulate Olivaro theme with specific block ID */
+        .olivaro-specific-demo {
+            background-color: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .olivaro-specific-demo #block-olivero-primary-local-tasks {
+            background-color: #e9ecef;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+            display: table; /* This is the default for Olivaro */
+            margin: 0 auto;
+        }
+        
+        /* Override for our test to show the effect */
+        .olivaro-specific-demo #block-olivero-primary-local-tasks.test-override {
+            display: block;
+        }
+        
+        .olivaro-specific-demo #block-olivero-primary-local-tasks li {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        .olivaro-specific-demo #block-olivero-primary-local-tasks li a {
+            text-decoration: none;
+            padding: 8px 12px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        .olivaro-specific-demo #block-olivero-primary-local-tasks li a:hover {
+            background-color: #e9ecef;
+        }
+        
+        .olivaro-specific-demo #block-olivero-primary-local-tasks li.is-active a {
+            background-color: #28a745;
+            color: white;
+        }
+        
+        /* Simulate admin pages */
+        .admin-demo {
+            background-color: #fff3cd;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .admin-demo .tabs.primary {
+            background-color: #d1ecf1;
+            padding: 10px;
+            border-bottom: 1px solid #bee5eb;
+        }
+        
+        .admin-demo .tabs.primary li {
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        .admin-demo .tabs.primary li a {
+            text-decoration: none;
+            padding: 8px 12px;
+            background-color: #f8f9fa;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        .admin-demo .tabs.primary li a:hover {
+            background-color: #e9ecef;
+        }
+        
+        .admin-demo .tabs.primary li.is-active a {
+            background-color: #007bff;
+            color: white;
+        }
+        
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        
+        p {
+            line-height: 1.6;
+        }
+    </style>
+    
+    <!-- Include our Primary Tab Style CSS -->
+    <link rel="stylesheet" href="css/primary-tab-style.css">
+</head>
+<body>
+    <h1>Primary Tab Style Module Test</h1>
+    <p>This page demonstrates how the Primary Tab Style module works with different Drupal themes.</p>
+    
+    <div class="barrio-demo">
+        <h2>Barrio Theme Structure (Frontend)</h2>
+        <p>This section simulates the HTML structure used by the Barrio theme on frontend pages.</p>
+        
+        <ul class="tabs primary">
+            <li class="is-active"><a href="#" class="active">View</a></li>
+            <li><a href="#">Edit</a></li>
+            <li><a href="#">Delete</a></li>
+            <li><a href="#">Revisions</a></li>
+        </ul>
+        
+        <p>Content would appear here in a real Drupal page. Notice how the primary tabs are styled according to the Barrio theme's structure. With our module, these tabs should appear at the bottom of the screen and be centered.</p>
+        
+        <p>Additional content to demonstrate that it's visible and not overlapped by the fixed tabs. This content should be fully visible and readable.</p>
+    </div>
+    
+    <div class="olivaro-demo">
+        <h2>Olivaro Theme Structure (Frontend)</h2>
+        <p>This section simulates the HTML structure used by the Olivaro theme on frontend pages.</p>
+        
+        <div id="block-primary-tabs">
+            <ul class="tabs primary">
+                <li class="is-active"><a href="#" class="active">View</a></li>
+                <li><a href="#">Edit</a></li>
+                <li><a href="#">Delete</a></li>
+                <li><a href="#">Revisions</a></li>
+            </ul>
+        </div>
+        
+        <p>Content would appear here in a real Drupal page. Notice how the primary tabs are styled according to the Olivaro theme's structure. With our module, these tabs should appear at the bottom of the screen and be centered.</p>
+        
+        <p>Additional content to demonstrate that it's visible and not overlapped by the fixed tabs. This content should be fully visible and readable.</p>
+    </div>
+    
+    <div class="olivaro-specific-demo">
+        <h2>Olivaro Theme Structure (Specific Element)</h2>
+        <p>This section simulates the HTML structure used by the Olivaro theme with the specific #block-olivero-primary-local-tasks element.</p>
+        
+        <div id="block-olivero-primary-local-tasks">
+            <ul class="tabs primary">
+                <li class="is-active"><a href="#" class="active">View</a></li>
+                <li><a href="#">Edit</a></li>
+                <li><a href="#">Delete</a></li>
+                <li><a href="#">Revisions</a></li>
+            </ul>
+        </div>
+        
+        <p>Content would appear here in a real Drupal page. Notice how the primary tabs are styled according to the Olivaro theme's structure with the specific #block-olivero-primary-local-tasks element. With our module, these tabs should appear at the bottom of the screen and be centered, while preserving the table display for this specific element.</p>
+        
+        <p>Additional content to demonstrate that it's visible and not overlapped by the fixed tabs. This content should be fully visible and readable.</p>
+    </div>
+    
+    <div class="admin-demo">
+        <h2>Admin Pages (Should Not Be Affected)</h2>
+        <p>This section simulates an admin page. In a real Drupal installation, the Primary Tab Style module would not be attached to this page at all, so the CSS styling would not be loaded.</p>
+        
+        <ul class="tabs primary">
+            <li class="is-active"><a href="#" class="active">View</a></li>
+            <li><a href="#">Edit</a></li>
+            <li><a href="#">Delete</a></li>
+            <li><a href="#">Revisions</a></li>
+        </ul>
+        
+        <p>This content represents an admin page. In a real Drupal installation, the primary tabs would maintain their default styling and position at the top of the content because the Primary Tab Style module is not attached to admin pages at all.</p>
+        
+        <p>Note: In this test file, the CSS is still loaded for demonstration purposes, but in a real Drupal installation, the CSS would not be attached to this page.</p>
+    </div>
+    
+    <div>
+        <h2>How the Module Works</h2>
+        <p>The Primary Tab Style module uses CSS to reposition the primary tabs:</p>
+        <ul>
+            <li>Uses <code>position: fixed</code> to fix the tabs to the bottom of the viewport</li>
+            <li>Uses <code>text-align: center</code> and <code>display: inline-block</code> to center the tabs</li>
+            <li>Adds padding to the body to prevent content overlap</li>
+            <li>Provides hover effects and active state styling</li>
+        </ul>
+        
+        <p>Key improvements made:</p>
+        <ul>
+            <li><strong>Admin Page Exclusion:</strong> The module now completely excludes admin pages by not attaching the CSS library at all, rather than just using CSS selectors to hide the styling</li>
+            <li><strong>Content Visibility:</strong> Fixed the content overlap issue by properly applying body padding only to non-admin pages</li>
+            <li><strong>Enhanced Theme Compatibility:</strong> Added additional CSS selectors to ensure compatibility with both Barrio and Olivaro themes</li>
+        </ul>
+        
+        <p>With our updated implementation, the tabs should now appear at the bottom of the screen and be centered on frontend pages, while admin pages remain completely unaffected and all content remains visible.</p>
+    </div>
+</body>
+</html>
